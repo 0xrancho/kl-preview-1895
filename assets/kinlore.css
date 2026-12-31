@@ -1,10 +1,11 @@
 @import url("https://fonts.googleapis.com/css2?family=Archivo:wdth,wght@62..125,100..900&family=IBM+Plex+Mono:wght@400;500;600&display=swap");
-/* Kinlore central site. One system: black, white, one marker colour.
+/* Kinlore central site. One system: black, white, pink for evidence, purple for the server.
    Kinlore has no colours of its own. Colour on these pages comes only from the families' sites and pictures. */
 :root{
   --ink:#08080a; --film:#101013; --film2:#17171b; --rule:#2c2c32; --rule2:#45454d;
   --text:#efefe9; --dim:#a9a9a2; --faint:#7d7d77;
-  --marker:#dcff3a; --marker-ink:#0b0c00;
+  --marker:#ff5cc8; --marker-ink:#14040e; /* pink: evidence, brand, main action */
+  --server:#ad7bff; --server-ink:#0d0518; /* purple: the Kinlore server and credits */
   --sans:"Archivo",system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;
   --mono:"IBM Plex Mono",ui-monospace,"SF Mono",Menlo,Consolas,monospace;
   --w:1240px;
@@ -148,13 +149,13 @@ section{padding:92px 0;border-bottom:1px solid var(--rule)}
 .turn .txt{color:var(--dim);min-width:0;overflow-wrap:anywhere}
 .turn .txt b{color:var(--text);font-weight:500}
 .turn .ok{color:var(--marker)}
-.ask{margin:8px 14px 14px;border:1px solid var(--marker);padding:14px}
+.ask{margin:8px 14px 14px;border:1px solid var(--server);padding:14px}
 .ask p{color:var(--text);margin:0 0 12px;font-family:var(--sans);font-size:15.5px;line-height:1.5}
 .ask ol{list-style:none;margin:0;padding:0;display:grid;gap:6px}
 .ask li{display:flex;justify-content:space-between;gap:12px;border:1px solid var(--rule2);padding:9px 11px;color:var(--text)}
 .ask li span:last-child{color:var(--dim);text-align:right}
-.ask li.sel{background:var(--marker);color:var(--marker-ink);border-color:var(--marker)}
-.ask li.sel span:last-child{color:var(--marker-ink)}
+.ask li.sel{background:var(--server);color:var(--server-ink);border-color:var(--server)}
+.ask li.sel span:last-child{color:var(--server-ink)}
 
 /* grades: 2 x 2, each with the handwriting it came from */
 .grades{display:grid;grid-template-columns:1fr 1fr;gap:28px}
@@ -181,7 +182,7 @@ section{padding:92px 0;border-bottom:1px solid var(--rule)}
 .split ul{list-style:none;margin:0;padding:0}
 .split li{padding:10px 0 10px 22px;border-top:1px solid var(--rule);font-size:15.5px;line-height:1.4;position:relative}
 .split li:before{content:"";position:absolute;left:0;top:17px;width:9px;height:9px;border:1.5px solid var(--dim)}
-.split .paid li:before{background:var(--marker);border-color:var(--marker)}
+.split .paid li:before{background:var(--server);border-color:var(--server)}
 .split .person li:before{border-radius:50%}
 .split .paid{background:var(--film)}
 .fine{font:400 12.5px/1.6 var(--mono);color:var(--dim);margin-top:20px;max-width:70em}
@@ -311,11 +312,11 @@ pre .p{color:var(--marker)}
 .big{font:800 64px/1 var(--sans);font-stretch:120%;letter-spacing:-.03em}
 .big small{font:400 15px var(--mono);color:var(--dim);letter-spacing:0;margin-left:10px;font-stretch:100%}
 .meter{height:10px;border:1px solid var(--rule2);margin:18px 0 14px;position:relative}
-.meter i{position:absolute;inset:0 auto 0 0;background:var(--marker)}
+.meter i{position:absolute;inset:0 auto 0 0;background:var(--server)}
 .kv{display:grid;grid-template-columns:150px 1fr;gap:0;font-size:14.5px;margin:0}
 .kv dt{color:var(--faint);font:400 12px/1.9 var(--mono);letter-spacing:.06em;text-transform:uppercase;padding:7px 0;border-top:1px solid var(--rule)}
 .kv dd{margin:0;padding:7px 0;border-top:1px solid var(--rule);overflow-wrap:anywhere}
-.dot{display:inline-block;width:8px;height:8px;background:var(--marker);margin-right:8px}
+.dot{display:inline-block;width:8px;height:8px;background:var(--server);margin-right:8px}
 table.t{width:100%;border-collapse:collapse;font-size:14.5px}
 .t th{text-align:left;font:500 11px var(--mono);letter-spacing:.09em;text-transform:uppercase;color:var(--faint);padding:0 14px 10px 0;border-bottom:1px solid var(--rule2);white-space:nowrap}
 .t td{padding:13px 14px 13px 0;border-bottom:1px solid var(--rule);vertical-align:top;line-height:1.4}
@@ -430,3 +431,7 @@ table.t{width:100%;border-collapse:collapse;font-size:14.5px}
 .claims li{cursor:default}
 .claims li:focus-visible{outline-offset:-2px}
 @media (max-width:900px){.gtable td:first-child{width:112px}}
+
+/* purple marks what runs on the server */
+.split .paid{box-shadow:inset 0 2px 0 var(--server)}
+.flow .box.k + * + .box,.flow .box.k + .box{border-color:var(--server)}
