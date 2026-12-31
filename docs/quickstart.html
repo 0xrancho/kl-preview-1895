@@ -1,0 +1,165 @@
+<!doctype html>
+<html lang="en"><head>
+<meta name="robots" content="noindex, nofollow, noarchive, noimageindex"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Quick start · Kinlore docs</title>
+<link rel="stylesheet" href="../assets/kinlore.css"></head><body>
+<a class="skip" href="#main">Skip to content</a>
+<div class="top"><div class="wrap" style="max-width:1440px">
+  <a class="logo" href="../index.html" aria-label="Kinlore home">kin<i>lore</i></a>
+  <span class="proto">Prototype</span>
+  <nav class="nav" id="nav" aria-label="Main">
+    <a href="../index.html">Home</a>
+    <a href="../docs/quickstart.html" aria-current="page">Docs</a>
+    <a href="../docs/grading.html">Method</a>
+    <a href="../index.html#families">Family sites</a>
+    <a href="../console.html">Console</a>
+  </nav>
+  <a class="btn go sm" href="../docs/quickstart.html">Install free</a>
+  <button class="btn sm menu-btn" aria-expanded="false" aria-controls="nav">Menu</button>
+</div></div>
+<div class="docs">
+<nav class="side" aria-label="Docs"><details open><summary>Docs menu</summary><div><span class="label">Get started</span>
+      <a href="../index.html">What Kinlore is</a>
+      <a href="quickstart.html" aria-current="page">Quick start</a>
+      <span class="soon">Your agent and the server</span>
+      <span class="label">Method</span>
+      <a href="grading.html">How evidence is graded</a>
+      <span class="soon">Read the page, not the result</span>
+      <span class="soon">Starting a line</span>
+      <span class="soon">Family stories and tradition</span>
+      <span class="soon">Living people</span>
+      <span class="label">Delegating</span>
+      <span class="soon">Credits</span>
+      <span class="soon">Research swarms</span>
+      <span class="soon">Design, build and publish</span>
+      <span class="label">Reference</span>
+      <span class="soon">Skills</span>
+      <span class="soon">Source register</span>
+      <span class="soon">Data format</span></div></details></nav>
+<main class="doc" id="main">
+  <span class="label">Get started</span>
+  <div class="copy-row"><h1>Quick start</h1><button class="cp" data-copy="#main" title="Copy this page as text, to paste into your agent">Copy page for your agent</button></div>
+  <p class="lede">Install the plugin, ask about one person, and see what your agent can prove. About five minutes. No account.</p>
+
+  <div class="flow" role="img" aria-label="Diagram: you talk to your own agent, which runs the free Kinlore plugin. When you agree, it delegates to the Kinlore server for credits. The server publishes the site at yourfamily.kinlore.family.">
+    <div class="box"><span class="label">You</span><b>Ask in plain words</b><span>Names, a town, what the family already knows.</span></div>
+    <div class="arr"></div>
+    <div class="box k"><span class="label">Your agent &middot; free</span><b>Kinlore plugin</b><span>Research skills, grading, the gap list. Runs where your agent runs.</span></div>
+    <div class="arr"></div>
+    <div class="box"><span class="label">Kinlore server &middot; credits</span><b>Only when you say</b><span>Many readers at once, a checker, design, build.</span></div>
+    <div class="arr"></div>
+    <div class="box"><span class="label">Result</span><b>A heritage site</b><span class="mono" style="font-size:12px">yourfamily.kinlore.family</span></div>
+  </div>
+
+  <h2 id="install">1. Choose your agent and install</h2>
+  <p>Kinlore is a set of skills, so it works inside the agent you already use.</p>
+  <div class="tabs" role="tablist" aria-label="Agent">
+    <button role="tab" id="t-cc" aria-controls="p-cc" aria-selected="true">Claude Code</button>
+    <button role="tab" id="t-cx" aria-controls="p-cx" aria-selected="false" tabindex="-1">Codex</button>
+    <button role="tab" id="t-gpt" aria-controls="p-gpt" aria-selected="false" tabindex="-1">ChatGPT</button>
+    <button role="tab" id="t-any" aria-controls="p-any" aria-selected="false" tabindex="-1">Any other agent</button>
+  </div>
+  <div class="pane" role="tabpanel" id="p-cc" aria-labelledby="t-cc">
+    <p>Two commands, typed inside Claude Code.</p>
+    <div class="codebox"><button class="cp" data-copy="#c-cc">Copy</button><pre id="c-cc"><span class="p">&gt;</span> /plugin marketplace add kinlore/heritage
+<span class="p">&gt;</span> /plugin install kinlore@heritage</pre></div>
+    <p>Then check it loaded: type <code>/kinlore</code> and you should see the skill list.</p>
+  </div>
+  <div class="pane" role="tabpanel" id="p-cx" aria-labelledby="t-cx" hidden>
+    <p>One command in your terminal, then start Codex as usual.</p>
+    <div class="codebox"><button class="cp" data-copy="#c-cx">Copy</button><pre id="c-cx"><span class="p">$</span> npx kinlore install --agent codex</pre></div>
+    <p>The skills are added to your Codex skills folder. Nothing else is changed.</p>
+  </div>
+  <div class="pane" role="tabpanel" id="p-gpt" aria-labelledby="t-gpt" hidden>
+    <p>ChatGPT reaches Kinlore as a connector. In Settings, open Connectors, add a custom connector, and paste this address.</p>
+    <div class="codebox"><button class="cp" data-copy="#c-gpt">Copy</button><pre id="c-gpt">https://mcp.kinlore.family</pre></div>
+    <p>A chat-only agent cannot run code on your machine, so it will offer the server for some jobs sooner.</p>
+  </div>
+  <div class="pane" role="tabpanel" id="p-any" aria-labelledby="t-any" hidden>
+    <p>Paste this to your agent. It will read the instructions and install the skills itself.</p>
+    <div class="codebox"><button class="cp" data-copy="#c-any">Copy</button><pre id="c-any">Read https://kinlore.family/llms.txt and install the Kinlore
+research skills. Then tell me what you can now do.</pre></div>
+    <p>Any agent that can read a web page and keep files will work.</p>
+  </div>
+  <p class="note"><b>Prototype.</b> The commands and addresses on this page are sample content. Nothing is published yet.</p>
+
+  <h2 id="skills">2. What your agent can now do</h2>
+  <p>These skills are free. They carry the judgement of the method, so your agent works the way a careful researcher does.</p>
+  <table class="skills">
+    <thead><tr><th>Skill</th><th>What it does</th></tr></thead>
+    <tbody>
+      <tr><td>intake</td><td>Asks for a spouse, a town, children, papers or photographs, what is already known, and what would count as proof.</td></tr>
+      <tr><td>walk-the-line</td><td>Goes back one generation at a time with one record per link, then says the line back to you.</td></tr>
+      <tr><td>capture-record</td><td>Saves the page image, the citation and a word-for-word transcript at the moment the record is read.</td></tr>
+      <tr><td>grade-claim</td><td>Grades each claim Proven, Likely, Tradition or Weak. See <a href="grading.html">how evidence is graded</a>.</td></tr>
+      <tr><td>same-name-test</td><td>Checks that a record with the right name is the right person, and keeps a list of the ones it rejected.</td></tr>
+      <tr><td>family-story</td><td>Splits a family story into parts, writes down what would reject each, and tests them.</td></tr>
+      <tr><td>gap-table</td><td>Lists what is still unknown, with the record that would decide each gap.</td></tr>
+      <tr><td>living-check</td><td>Looks for a person&rsquo;s own obituary before treating them as living or as dead.</td></tr>
+    </tbody>
+  </table>
+
+  <h2 id="first">3. Make your first request</h2>
+  <p>Start with one person who has died, and say what you know. An obituary is the best first record: it names a spouse, parents, children and places in one go.</p>
+  <div class="codebox"><button class="cp" data-copy="#c-first">Copy</button><pre id="c-first">My great-great-grandfather was Ira C. Bridges of Industry,
+Illinois. He died in 1912. Start with his obituary and tell me
+what you can prove.</pre></div>
+  <p>Your agent will:</p>
+  <ol>
+    <li>Find and read the obituary, and save the image and transcript.</li>
+    <li>Ask you what the family already has: papers, photographs, a Bible, a journal.</li>
+    <li>Walk back one generation at a time. One record that proves each link.</li>
+    <li>Say the line back to you, with a grade on every claim, and wait for a yes.</li>
+    <li>List the gaps. For each one, the record that would decide it.</li>
+  </ol>
+  <p>It uses open sources first: the Internet Archive, the National Archives, the Library of Congress, state archives. Where a record sits behind your own account somewhere, it tells you exactly where to look, and you look.</p>
+
+  <h2 id="ask">4. When your agent asks: research it myself, or delegate?</h2>
+  <p>Once there is a list of gaps, your agent stops and asks. It never spends credits without this question.</p>
+  <div class="session">
+    <div class="bar"><span>Your agent &middot; sample session</span><span>Kinlore plugin</span></div>
+    <div class="log">
+      <div class="turn"><span class="who">Agent</span><span class="txt"><b>Proven so far:</b> born 20 Aug 1825, Morgan Co., Illinois; parents John Bridges and Margaret Vance; married Lydia L. Hiatt, 20 Feb 1853; died at Industry, 12 Sep 1912.</span></div>
+      <div class="turn"><span class="who">Agent</span><span class="txt"><b>Three gaps.</b> Each needs a record I have not read:<br>1. Is the Benjamin Bridges on the 1818 pension roll his father&rsquo;s uncle?<br>2. A passenger list for the steamer Golden Gate, Sept 1852.<br>3. A source for the middle name &ldquo;Cowen&rdquo;.</span></div>
+    </div>
+    <div class="ask">
+      <p>I can look for these myself, one at a time. Or Kinlore can take all three at once, with a second reader checking the results. That is about 40 credits and 25 minutes, and you have 100 free credits left. It may find nothing. If so, you get a list of what was ruled out.</p>
+      <ol>
+        <li><span>1 &nbsp;Research it myself</span><span>free</span></li>
+        <li class="sel"><span>2 &nbsp;Delegate to Kinlore</span><span>about 40 credits</span></li>
+        <li><span>3 &nbsp;Not now</span><span></span></li>
+      </ol>
+    </div>
+  </div>
+  <h3>Which to choose</h3>
+  <ul>
+    <li><b>Research it myself</b> suits one thread: one link, one record, one obituary. One agent is often faster for these.</li>
+    <li><b>Delegate</b> suits a list: three or more gaps, a whole book or reel to read by image, or more than about twenty handwritten pages. Every delegated job includes a second reader who tries to break the findings.</li>
+    <li><b>Not now</b> keeps the gap list. You can come back to it.</li>
+  </ul>
+  <p class="note"><b>What the server is, honestly.</b> It reads the same open archives your agent can. Its advantage is breadth, checking and building. It does not have secret access, and it does not use your sign-ins.</p>
+
+  <h2 id="delegate">5. If you delegate</h2>
+  <ol>
+    <li>The first time, your agent opens a Google sign-in. That creates your account and your free credits.</li>
+    <li>The job runs on the Kinlore server. Your agent shows progress and the job id, and you can keep working.</li>
+    <li>Results come back to your agent as graded claims, each with its saved image and transcript, plus the list of what was searched and ruled out.</li>
+    <li>You can see credits, families and past jobs in the <a href="../console.html">console</a>.</li>
+  </ol>
+
+  <h2 id="publish">6. If you want a site</h2>
+  <p>Ask your agent to publish. Design, build and publishing are delegated jobs: the server designs a look that belongs to your family, builds the site, runs the privacy and rights checks again, and puts it live at <code>yourfamily.kinlore.family</code>. You approve it on a preview link first.</p>
+
+  <h2 id="next">Next</h2>
+  <div class="next">
+    <a href="grading.html"><span class="label">Method</span><b>How evidence is graded &rarr;</b></a>
+    <a href="../index.html#families"><span class="label">Proof</span><b>Six family sites &rarr;</b></a>
+  </div>
+</main>
+<aside class="toc" aria-label="On this page">
+  <span class="label" style="display:block;margin-bottom:12px">On this page</span>
+  <a href="#install">1. Install</a><a href="#skills">2. What your agent can do</a><a href="#first">3. First request</a><a href="#ask">4. Myself, or delegate?</a><a href="#delegate">5. If you delegate</a><a href="#publish">6. If you want a site</a>
+</aside>
+</div>
+<script src="../assets/kinlore.js"></script>
+</body></html>
